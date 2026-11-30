@@ -27,6 +27,10 @@ To ensure this directory remains universally useful to a broad audience, it prio
 * Office Suite
 
   * [LibreOffice](https://www.libreoffice.org): An open-source, privacy-oriented office suite that is developed and distributed without out-of-the-box AI functionality.
+
+* Writing tools:
+
+  * [Wryte](https://wryte.net): A Mac app for writing novels, short stories, non-fiction, theses and screenplays in one local project. The site states that Wryte has no AI: it never writes, rewrites or suggests a word. [[Link]](https://wryte.net)
  
 * Email Providers:
   
