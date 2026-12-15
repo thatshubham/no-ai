@@ -33,8 +33,11 @@ To ensure this directory remains universally useful to a broad audience, it prio
   * [Tutanota](https://tuta.com): A secure and private email service that offers end-to-end encryption for all data. Has a publicly stated policy against integrating AI features for privacy reasons. [[Link]](https://tuta.com/blog/no-ai-email)
 
  * Creative Tools:
-   * [Procreate](https://procreate.com): A popular raster graphics editor app for digital painting developed for iOS and iPadOS. The developers have taken a firm, public stance against integrating any generative AI features, promising not to access user art or track user activity. [[Link]](https://procreate.com/ai) 
-   
+   * [Procreate](https://procreate.com): A popular raster graphics editor app for digital painting developed for iOS and iPadOS. The developers have taken a firm, public stance against integrating any generative AI features, promising not to access user art or track user activity. [[Link]](https://procreate.com/ai)
+
+* Writing Tools:
+
+  * [JSpell](https://www.jspell.com/): A free NO AI spelling and grammar checker with an optional extension for Chrome, Edge and Firefox. It checks with dictionaries and hand-written rules, not AI, and never rewrites your text. The extension runs on your own computer, nothing you write is sent anywhere. [[Link]](https://www.jspell.com/extension/)
  
 * Social Networks:
   
