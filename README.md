@@ -34,6 +34,8 @@ To ensure this directory remains universally useful to a broad audience, it prio
 
  * Creative Tools:
    * [Procreate](https://procreate.com): A popular raster graphics editor app for digital painting developed for iOS and iPadOS. The developers have taken a firm, public stance against integrating any generative AI features, promising not to access user art or track user activity. [[Link]](https://procreate.com/ai) 
+   * [Gimp](https://www.gimp.org/): (GNU Image Manipulation Program) is a free, open-source raster graphics editor for Linux, macOS, and Windows. The developers made it clear in December 2026 that they are adopting  anti AI policy on the repo's README.md. [[Link]](gitlab.gnome.org/GNOME/gimp/-/commit/04e7f69d779d99d32a7c0156ce296f83b84bd600) 
+
    
  
 * Social Networks:
